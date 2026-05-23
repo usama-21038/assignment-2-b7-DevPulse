@@ -1,5 +1,6 @@
 import type { Application } from "express";
 import express from "express";
+import { userRoute } from "./modules/user/user.router";
 
 
 const app:Application=express();
@@ -15,5 +16,6 @@ app.get("/",(req,res)=>{
     })
 });
 
+app.use("/api/users",userRoute);
 
 export default app;
